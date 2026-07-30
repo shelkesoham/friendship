@@ -5,7 +5,7 @@ import img1 from "../WhatsApp Image 2026-07-28 at 11.46.36.jpeg";
 import img2 from "../WhatsApp Image 2026-07-28 at 11.46.38.jpeg";
 import img3 from "../WhatsApp Image 2026-07-28 at 11.46.39.jpeg";
 import img4 from "../WhatsApp Image 2026-07-28 at 11.46.39 (1).jpeg";
-import img5 from "../WhatsApp Image 2026-07-28 at 11.46.39 (2).jpeg";
+import img5 from "../WhatsApp Image 2026-07-30 at 19.15.02.jpeg";
 
 
 
